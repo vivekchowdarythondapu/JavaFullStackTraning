@@ -16,6 +16,10 @@ Each day includes:
 - Day 1 – Java Programs and Class Notes
 - Day 2 – Java Programs and Class Notes
 - Day 3 – Java Programs and Class Notes
+- Day 4 – Java Programs (Day4.java, Day4A.java)
+- Day 5 – Java Programs and Class Notes
+- Day 6 – Java Programs and Class Notes
+- Day 7 – Java Programs and Class Notes
 - Additional days will be updated regularly.
 
 ## Purpose
